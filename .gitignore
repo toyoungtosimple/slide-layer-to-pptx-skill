@@ -1,0 +1,30 @@
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# 密钥与本地环境变量（严禁提交）
+.env
+.env.*
+*.key
+*.pem
+
+# 本地运行中间产物与输出文件
+*.pptx
+*.zip
+work/
+out/
+tmp/
+extracted/
+error_response.txt
+response_meta.json
